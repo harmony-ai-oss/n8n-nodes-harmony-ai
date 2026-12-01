@@ -1,6 +1,6 @@
 export const HARMONY_CREDENTIAL_NAME = "harmonyAiApi";
 
-export const HARMONY_PACKAGE_VERSION = "0.1.3";
+export const HARMONY_PACKAGE_VERSION = "0.1.4";
 
 export const HARMONY_USER_AGENT = `harmony-n8n/${HARMONY_PACKAGE_VERSION}`;
 

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 
-import { HarmonyAiApi } from "./HarmonyAiApi.credentials.ts";
+import { HarmonyAiApi } from "../credentials/HarmonyAiApi.credentials.ts";
 
 describe("HarmonyAiApi", () => {
   it("sends each request to the detected region with the API key", async () => {

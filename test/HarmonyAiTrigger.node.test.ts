@@ -2,9 +2,9 @@ import assert from "node:assert/strict";
 import { createHmac, randomBytes } from "node:crypto";
 import { describe, it } from "node:test";
 
-import { N8nContextDriver } from "../../shared/n8n-context.driver.ts";
+import { N8nContextDriver } from "../shared/n8n-context.driver.ts";
 
-import { HarmonyAiTrigger } from "./HarmonyAiTrigger.node.ts";
+import { HarmonyAiTrigger } from "../nodes/HarmonyAiTrigger/HarmonyAiTrigger.node.ts";
 
 const secretBytes = randomBytes(32);
 const secret = `whsec_${secretBytes.toString("base64")}`;

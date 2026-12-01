@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 
-import { N8nContextDriver } from "../../shared/n8n-context.driver.ts";
+import { N8nContextDriver } from "../shared/n8n-context.driver.ts";
 
-import { HarmonyAi } from "./HarmonyAi.node.ts";
+import { HarmonyAi } from "../nodes/HarmonyAi/HarmonyAi.node.ts";
 
 const node = new HarmonyAi();
 
